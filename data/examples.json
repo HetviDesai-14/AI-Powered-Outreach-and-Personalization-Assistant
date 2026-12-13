@@ -1,0 +1,5 @@
+{
+  "Healthcare":"Willow Clinic | Automation Engineer\nOur intake team manually reviews incoming referral documents. We need Python and OCR skills to extract structured fields from PDFs, identify missing information and route exceptions for human review. Experience integrating document workflows with existing operations is helpful.",
+  "Manufacturing":"ForgeLine | Reliability Data Analyst\nOur factory maintenance team needs help detecting early signs of equipment faults. Analyze vibration sensor time series and create anomaly alerts for predictive maintenance. Explain patterns to production engineers and document the monitoring pipeline.",
+  "Retail":"Juniper Stores | Forecasting Specialist\nOur shops need weekly inventory forecasts across multiple stores. Model sales history, promotional periods and seasonal effects using Python. Help our buyers understand demand changes and plan stock levels."
+}

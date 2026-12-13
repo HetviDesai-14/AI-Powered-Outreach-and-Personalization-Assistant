@@ -1,0 +1,8 @@
+[
+  {"id":"HC1","domain":"Healthcare","title":"Referral intake assistant","summary":"Extracted referral fields, flagged incomplete forms and routed exceptions for staff review using Python and OCR."},
+  {"id":"HC2","domain":"Healthcare","title":"Care team knowledge search","summary":"Built a retrieval assistant for clinic operating procedures with source references and staff feedback."},
+  {"id":"MF1","domain":"Manufacturing","title":"Equipment monitoring","summary":"Analyzed sensor time series to flag vibration anomalies and support predictive maintenance."},
+  {"id":"MF2","domain":"Manufacturing","title":"Supplier quality checks","summary":"Built SQL validation for purchase orders and a Power BI dashboard showing recurring supplier data issues."},
+  {"id":"RT1","domain":"Retail","title":"Demand planning","summary":"Forecast weekly inventory needs from store sales, promotions and seasonal patterns using Python."},
+  {"id":"RT2","domain":"Retail","title":"Customer support triage","summary":"Classified return requests by topic and routed unresolved tickets to customer service specialists."}
+]
