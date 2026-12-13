@@ -1,4 +1,4 @@
-# ContextMail
+
 ### AI-Powered Outreach and Personalization Assistant
 
 **Turn a public job posting into an editable, evidence-based B2B introduction. You stay in control of every claim.**
